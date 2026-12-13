@@ -73,7 +73,7 @@
 | 🐳 **inception** | Multi-container network infrastructure using Docker Compose | ✅ Finished |
 | 📚 **BookLibrary** | Full-stack web application using Java, Spring Boot & Spring Security | ✅ Finished |
 | 🐚 **minishell** | Custom UNIX shell execution environment | ✅ Finished |
-| 🏓 **ft_transcendence** | Real-time multiplayer Pong game | ⏳ In Progress |
+| 🏓 **ft_transcendence** | workspace Task Manager| ✅ Finished |
 
 ---
 
